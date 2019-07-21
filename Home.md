@@ -7,3 +7,5 @@ This repo was created:
 * To show pull requests
 * To show issues
 * To show wiki's
+
+[How to contribute](https://github.com/mahmoud-elsherif/single-repo-example/wiki/How-to-Contribute)
