@@ -1,4 +1,4 @@
-#Welcome to the single-repo-example wiki!
+# Welcome to the single-repo-example wiki!
 
 ## Introduction
 
